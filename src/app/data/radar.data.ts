@@ -559,4 +559,28 @@ export const blips: Blip[] = [
     ring: Ring.Assess,
     quadrant: Quadrant.Platforms,
   },
+  {
+    name: 'Jest',
+    description:
+      'A JavaScript testing framework with a built-in test runner, assertion library, mocking, and snapshot testing.',
+    ring: Ring.Caution,
+    quadrant: Quadrant.LanguagesAndFrameworks,
+    comment: 'Nothing wrong with Jest, but for apps built with Vite, Vitest is the natural fit.',
+  },
+  {
+    name: 'Vitest',
+    description:
+      'A JavaScript testing framework built on Vite, with a built-in test runner, assertion library, mocking, and snapshot testing.',
+    ring: Ring.Trial,
+    quadrant: Quadrant.LanguagesAndFrameworks,
+  },
+  {
+    name: 'TOGAF ADM',
+    description:
+      'The Architecture Development Method of The Open Group Architecture Framework: an iterative, phase-based process for developing and governing enterprise architecture, from vision through business, data, application, and technology architectures to migration planning.',
+    ring: Ring.Assess,
+    quadrant: Quadrant.Techniques,
+    comment:
+      'I would never walk into a company and push TOGAF, but some parts of it are still useful. If an enterprise has no technology architecture, data architecture or overall target architecture, establishing them makes discussions about new features a lot easier.',
+  },
 ];
